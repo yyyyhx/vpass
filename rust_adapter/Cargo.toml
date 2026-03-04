@@ -1,0 +1,16 @@
+[package]
+name = "vpass_pairing_adapter_real"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Rust-backed adapter module for V-PASS ECU crypto backend"
+
+[lib]
+name = "vpass_pairing_adapter_real"
+crate-type = ["cdylib"]
+
+[dependencies]
+bbs = "0.4.1"
+bls12_381 = "0.8"
+pyo3 = { version = "0.22", features = ["extension-module"] }
+sha2 = "0.10"

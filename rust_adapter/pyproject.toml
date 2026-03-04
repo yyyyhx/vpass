@@ -1,0 +1,13 @@
+[build-system]
+requires = ["maturin>=1.5,<2.0"]
+build-backend = "maturin"
+
+[project]
+name = "vpass-pairing-adapter-real"
+version = "0.1.0"
+description = "Rust-backed adapter module for V-PASS ECU crypto backend"
+requires-python = ">=3.10"
+
+[tool.maturin]
+module-name = "vpass_pairing_adapter_real"
+bindings = "pyo3"
