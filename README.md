@@ -1,6 +1,6 @@
 # Artifact Evaluation: V-PASS
 
-This repository contains the source code and experimental scripts for **V-PASS: Sybil-Resistant Pseudonym Self-Provisioning for V2X**. This artifact provides a functional prototype of the V-PASS protocol, including the hardware-anchored rate-limiting (SEService), the ECU-side cryptographic proof generation (ECUService), and the decentralized verification logic.
+This repository contains the source code and experimental scripts for **V-PASS: Sybil-Resistant Pseudonym Self-Provisioning for V2X (WiSec' 26)**. This artifact provides a functional prototype of the V-PASS protocol, including the hardware-anchored rate-limiting (SEService), the ECU-side cryptographic proof generation (ECUService), and the decentralized verification logic.
 
 ## Overview
 
